@@ -1,0 +1,10 @@
+@media (max-width:900px){.hero-in{grid-template-columns:1fr}.avatar{order:-1;width:min(260px,70vw)}.about,.project{grid-template-columns:1fr}.p-media{min-height:180px}}
+@media (max-width:860px){#menu{gap:.9rem}#menu a{font-size:.88rem}}
+@media (max-width:760px){
+ #nav-toggle{display:block}
+ #menu{display:none;position:absolute;top:64px;inset-inline:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
+ #menu.open{display:flex}#menu a{padding:1rem 1.5rem;font-size:1.05rem}#menu a::after{display:none}
+ body{font-size:1rem}.btn{padding:.75rem 1.2rem}.contact{padding:1.4rem}
+}
+
+@media print{header.nav,#top,.toast,.lb{display:none!important}body{background:#fff;color:#000}.glass{border-color:#999}a{text-decoration:underline}}
